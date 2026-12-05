@@ -1,3 +1,4 @@
+
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "siddarabetta-ayurveda-booking",
@@ -11,7 +12,7 @@
   "kv_namespaces": [
     {
       "binding": "AVAILABILITY_KV",
-      "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+      "id": "97b087b301d04cc1ad37b65847501af5"
     }
   ]
 }
